@@ -17,14 +17,14 @@
     "@astrojs/markdown-satteri": "^0.4.6",
     "@astrojs/rss": "^4.0.19",
     "@astrojs/sitemap": "^3.7.6",
-    "@sentry/browser": "^11.16.0",
+    "@sentry/browser": "^11.20.0",
     "astro": "^7.4.13"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@biomejs/biome": "^2.6.8",
-    "sharp": "^0.35.5",
+    "@biomejs/biome": "^2.6.9",
+    "sharp": "^0.35.6",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
