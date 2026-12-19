@@ -30,7 +30,7 @@ blocks the Pages deploy. Don't downgrade the workflow to `withastro/action` (it 
   button scrolls into view (IntersectionObserver) — never on page load, so a bounce never pings
   Supabase with the visitor's IP. A like is a deliberate click, deduped in `localStorage` (no
   cookie). Writes go ONLY through the `bump_like` SECURITY DEFINER function
-  (`supabase/likes.sql`, run once in the dashboard), which clamps the delta to ±1 — the
+  (`supabase/likes.sql`, run once in the dashboard; own `til` schema, exposed in the API settings, so requests send `Accept-Profile`/`Content-Profile: til`; new slugs capped at 500 rows), which clamps the delta to ±1 — the
   publishable key can't set arbitrary counts. Plain PostgREST, no SDK bundled. `config.likes`
   empty = feature off (button not rendered).
 - **Fonts are self-hosted** (`public/fonts/`, `src/styles/fonts.css`) — no third-party font
