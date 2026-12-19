@@ -64,8 +64,8 @@ const enabled = Boolean(supabaseUrl && supabaseKey);
     const fetchCount = async () => {
       try {
         const res = await fetch(
-          `${url}/rest/v1/til_likes?slug=eq.${encodeURIComponent(slug)}&select=likes`,
-          { headers },
+          `${url}/rest/v1/likes?slug=eq.${encodeURIComponent(slug)}&select=likes`,
+          { headers: { ...headers, "Accept-Profile": "til" } },
         );
         const rows = (await res.json()) as Array<{ likes: number }>;
         count = rows[0]?.likes ?? 0;
@@ -97,7 +97,11 @@ const enabled = Boolean(supabaseUrl && supabaseKey);
       try {
         const res = await fetch(`${url}/rest/v1/rpc/bump_like`, {
           method: "POST",
-          headers: { ...headers, "Content-Type": "application/json" },
+          headers: {
+            ...headers,
+            "Content-Type": "application/json",
+            "Content-Profile": "til",
+          },
           body: JSON.stringify({ post_slug: slug, dir }),
         });
         const fresh = (await res.json()) as number;
