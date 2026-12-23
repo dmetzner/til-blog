@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-`til.metzner.uk` — a tiny "Today I Learned" blog. Astro static site, same dark-neon look as
+`til.metzner.uk` — a tiny "Things I Learned" blog. Astro static site, same dark-neon look as
 the portfolio (`daniel.metzner.uk`). Commands and how to write a post: `README.md`.
 
 ## The gate

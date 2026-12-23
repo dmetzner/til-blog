@@ -1,6 +1,6 @@
 # til.metzner.uk
 
-A small **Today-I-Learned** blog — short notes on the things I run into while building.
+A small **Things I Learned** blog — short notes on the things I run into while building.
 Static [Astro](https://astro.build) site, same dark-neon look as
 [daniel.metzner.uk](https://daniel.metzner.uk), which pulls its latest notes from here.
 

@@ -18,7 +18,7 @@ const svg = `<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http:/
   <rect width="1200" height="630" fill="url(#g1)"/>
   <rect width="1200" height="630" fill="url(#g2)"/>
   <text x="90" y="112" font-family="monospace" font-size="30" font-weight="700"><tspan fill="url(#til)">til</tspan><tspan fill="#e7e7ea"> · daniel metzner</tspan></text>
-  <text x="84" y="305" font-family="sans-serif" font-size="124" font-weight="800" fill="#e7e7ea" letter-spacing="-3">Today I</text>
+  <text x="84" y="305" font-family="sans-serif" font-size="124" font-weight="800" fill="#e7e7ea" letter-spacing="-3">Things I</text>
   <text x="84" y="430" font-family="sans-serif" font-size="124" font-weight="800" fill="#e7e7ea" letter-spacing="-3">Learned</text>
   <text x="90" y="516" font-family="sans-serif" font-size="33" fill="#c2c2cb">The small stuff that quietly makes you a better dev —</text>
   <text x="90" y="560" font-family="sans-serif" font-size="33" fill="#c2c2cb">one note at a time.</text>
